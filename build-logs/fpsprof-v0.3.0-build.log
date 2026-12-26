@@ -1,0 +1,52 @@
+# Build proof: fpsprof 0.3.0
+date: 2026-12-26T20:07:15Z
+host: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+rustc: rustc 1.99.1 (58cf8f9c3 2026-10-13)
+launcher: horizon-launcher 0.2.125
+source: https://github.com/roman25565/fpsprof-horizon at v0.3.0 (1395c2a27e43f3055c7cdc4f861537c38dd93d89)
+Note: switching to '1395c2a27e43f3055c7cdc4f861537c38dd93d89'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+game = "26.4.1"
+horizon = "fe2aeab55844548807f4d4569ef6d4eae54906b1"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
+--- cargo horizon-mod build (in mod/)
+SDK fe2aeab (build fe2aeab55844548807f4d4569ef6d4eae54906b1) in ./.horizon/sdk
+Built ./target/horizon-mod/fpsprof.hmod
+Nightly compatibility: portable. Carries forward automatically across Nightlies while the API items it uses stay unchanged. No daily rebuild needed.
+Built native library ./target/horizon-mod/native/fe2aeab55844/libfpsprof.so
+Build log: ./target/horizon-mod/native/fe2aeab55844/build.log
+exit 0
+built   5ffbbfdda2a76da74bee5c1b6edc1168f01fd9e8eba147e8ee81807efa19ea01
+release 5ffbbfdda2a76da74bee5c1b6edc1168f01fd9e8eba147e8ee81807efa19ea01 (fpsprof-0.3.0.hmod)
+MATCH: the release file is byte for byte the package built from the tag
+--- cargo horizon-mod check <release file>
+fpsprof 0.3.0 (native-mod, format native-1/fe2aeab55844548807f4d4569ef6d4eae54906b1/4b21053b491513f3991272cca1898e39889de06c, for 26.4.1)
+  22952 bytes, SHA-256 5ffbbfdda2a76da74bee5c1b6edc1168f01fd9e8eba147e8ee81807efa19ea01, unsigned
+  native source: unsandboxed; not executed by the registry check. Compile and test against the exact pinned Horizon and Mixins revisions before review.
+Nightly compatibility: portable. Carries forward automatically across Nightlies while the API items it uses stay unchanged. No daily rebuild needed.
+--- horizon-launcher native-build (client, nightly-2026-12-24-ee172b7, launcher 0.2.125)
+fpsprof.hmod
+Checking 1 mod
+Using the mod tools for the Dec 24 update kept from an earlier build
+Prebuilt game: only the mods compile (optimized)
+Compiling the mods against the prebuilt game
+Compiling fpsprof (1 of 1)
+Installing the build
+Your mods are built (took 6 s).
+native-ee172b7-a844d462ae01 built and selected for its instance.
+exit 0
